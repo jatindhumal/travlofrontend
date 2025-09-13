@@ -1,3 +1,46 @@
+# Travlo Travel Website
+
+A production-ready Next.js travel website boilerplate using Tailwind CSS, shadcn/ui, Redux Toolkit, and Stripe integration.
+
+## Features
+
+- Next.js 14+ (App Router, TypeScript)
+- Tailwind CSS for styling
+- shadcn/ui for modern UI components
+- Redux Toolkit for state management
+- Stripe payment integration
+- JWT authentication
+- Clean src folder structure
+- Plans listing with pagination and filters
+- Cart and checkout flow
+
+## Folder Structure
+
+```
+src/
+  ├── api/         # API calls (plans, users, stripe)
+  ├── components/
+  │     ├── UI/    # shadcn/ui components
+  │     └── custom/ # custom components
+  ├── pages/       # Next.js pages (page.tsx, layout.tsx)
+  ├── store/       # Redux store and Provider
+  ├── utils/       # Utility functions
+  └── app/         # App Router structure
+```
+
+## Getting Started
+
+1. Install dependencies: `npm install`
+2. Run the development server: `npm run dev`
+
+## Environment Variables
+
+- Configure backend API URLs and Stripe keys in `.env.local`
+
+## License
+
+MIT
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

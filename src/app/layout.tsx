@@ -22,12 +22,22 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // Import Provider from store
+  const Provider = require("@/store/Provider").default;
+  const Header = require("@/components/custom/Header").default;
+  const Footer = require("@/components/custom/Footer").default;
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-white text-black`}
       >
-        {children}
+        <Provider>
+          <div className="flex flex-col min-h-screen">
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </div>
+        </Provider>
       </body>
     </html>
   );
